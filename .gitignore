@@ -1,5 +1,29 @@
+# ── Kotlin/Android build ──
+mobile/.gradle/
+mobile/build/
+mobile/app/build/
+mobile/local.properties
+mobile/.kotlin/
+mobile/captures/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# ── Data ──
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SSH keys
 deploy_key_new
 deploy_key_new.pub
-pi
-*.md
-.gitignore
+
+# Google OAuth secrets
+client_secret_*.json
+
+# Tooling
+.pi/
